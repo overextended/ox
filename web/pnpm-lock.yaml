@@ -28,13 +28,13 @@ importers:
         version: 0.2.6(@fortawesome/fontawesome-svg-core@6.7.2)(react@18.2.0)
       '@mantine/core':
         specifier: ^5.10.0
-        version: 5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(@mantine/hooks@5.10.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0)))(@types/react@18.3.31)(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
+        version: 5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(@mantine/hooks@5.10.5(react@18.2.0))(@types/react@18.3.31)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@mantine/dates':
         specifier: ^5.10.0
-        version: 5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(@mantine/core@5.10.5(@mantine/hooks@5.10.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0)))(react@18.2.0)(react-dom@18.2.0(react@18.2.0)))(@mantine/hooks@5.10.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0)))(@types/react@18.3.31)(dayjs@1.11.23)(react@18.2.0)
+        version: 5.10.5(@mantine/core@5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(@mantine/hooks@5.10.5(react@18.2.0))(@types/react@18.3.31)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(@mantine/hooks@5.10.5(react@18.2.0))(dayjs@1.11.23)(react@18.2.0)
       '@mantine/hooks':
         specifier: ^5.10.0
-        version: 5.10.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
+        version: 5.10.5(react@18.2.0)
       '@vitejs/plugin-react':
         specifier: ^4.2.0
         version: 4.7.0(vite@5.4.21(@types/node@20.19.43))
@@ -43,10 +43,10 @@ importers:
         version: 1.11.23
       focus-trap-react:
         specifier: ^9.0.2
-        version: 9.0.2(prop-types@15.8.1)(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
+        version: 9.0.2(prop-types@15.8.1)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       framer-motion:
         specifier: ^8.0.2
-        version: 8.5.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
+        version: 8.5.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       prettier:
         specifier: ^2.7.1
         version: 2.8.8
@@ -61,7 +61,7 @@ importers:
         version: 7.91.0(@types/react@18.3.31)(react@18.2.0)
       react-hot-toast:
         specifier: ^2.5.2
-        version: 2.6.1(@types/react@18.3.31)(@types/react-dom@18.3.7(@types/react@18.3.31))(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
+        version: 2.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       react-markdown:
         specifier: ^8.0.1
         version: 8.0.7(@types/react@18.3.31)(react@18.2.0)
@@ -275,11 +275,6 @@ packages:
 
   '@emotion/utils@1.4.2':
     resolution: {integrity: sha512-3vLclRofFziIa3J2wDh9jjbkUz9qk5Vi3IZ/FSTKViB0k+ef0fPV7dYrUIugbgupYDx7v9ud/SjrtEP8Y4xLoA==}
-    peerDependencies:
-      '@emotion/sheet': '*'
-    peerDependenciesMeta:
-      '@emotion/sheet':
-        optional: true
 
   '@emotion/weak-memoize@0.4.0':
     resolution: {integrity: sha512-snKqtPW01tN0ui7yu9rGv69aJXr/a/Ywvl11sUjNtEcRc+ng/mQriFL0wLXMef74iHa/EkftbDzU9F8iFbH+zg==}
@@ -439,10 +434,6 @@ packages:
     peerDependencies:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
-      use-isomorphic-layout-effect: '*'
-    peerDependenciesMeta:
-      use-isomorphic-layout-effect:
-        optional: true
 
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
@@ -454,14 +445,6 @@ packages:
   '@fortawesome/fontawesome-svg-core@6.7.2':
     resolution: {integrity: sha512-yxtOBWDrdi5DD5o1pmVdq3WMCvnobT0LU6R8RyyVXPvFRd2o79/0NCuQoCjNTeZz9EzA9xS3JxNWfv54RIHFEA==}
     engines: {node: '>=6'}
-    peerDependencies:
-      '@babel/helper-module-imports': '*'
-      babel-plugin-macros: '*'
-    peerDependenciesMeta:
-      '@babel/helper-module-imports':
-        optional: true
-      babel-plugin-macros:
-        optional: true
 
   '@fortawesome/free-brands-svg-icons@6.7.2':
     resolution: {integrity: sha512-zu0evbcRTgjKfrr77/2XX+bU+kuGfjm0LbajJHVIgBWNIDzrhpRxiCPNT8DW5AdmSsq7Mcf9D1bH0aSeSUSM+Q==}
@@ -517,10 +500,6 @@ packages:
     resolution: {integrity: sha512-hFQp71QZDfivPzfIUOQZfMKLiOL/Cn2EnzacRlbUr55myteTfzYN8YMt+nzniE/6c4IRopFHEAdbKEtfyQc6kg==}
     peerDependencies:
       react: '>=16.8.0'
-      react-dom: '*'
-    peerDependenciesMeta:
-      react-dom:
-        optional: true
 
   '@mantine/styles@5.10.5':
     resolution: {integrity: sha512-0NXk8c/XGzuTUkZc6KceF2NaTCMEu5mHR4ru0x+ttb9DGnLpHuGWduTHjSfr4hl6eAJgedD0zauO+VAhDzO9zA==}
@@ -880,8 +859,8 @@ packages:
     engines: {node: '>=10.14', npm: '>=6', yarn: '>=1'}
     hasBin: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   csstype@3.0.9:
@@ -927,11 +906,6 @@ packages:
     resolution: {integrity: sha512-mg3OPMV4hXywwpoDxu3Qda5xCKQi+vCTZq8S9J/EpkhB2HzKXq4SNFZE3+NK93JYxc8VMSep+lOUSC/RVKaBqw==}
     engines: {node: '>=12'}
     hasBin: true
-    peerDependencies:
-      pnpapi: '*'
-    peerDependenciesMeta:
-      pnpapi:
-        optional: true
 
   escalade@3.2.0:
     resolution: {integrity: sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==}
@@ -992,17 +966,7 @@ packages:
   goober@2.1.19:
     resolution: {integrity: sha512-U7veizMqxyKlM58+Z5j2ngJBH/r9siDmxpvNxSw0PylF6WQvrASJEZrxh1hidRBJc2jqoBVSyOban5u8m+6Rxg==}
     peerDependencies:
-      '@babel/helper-module-imports': '*'
-      babel-plugin-macros: '*'
       csstype: ^3.0.10
-      style-vendorizer: '*'
-    peerDependenciesMeta:
-      '@babel/helper-module-imports':
-        optional: true
-      babel-plugin-macros:
-        optional: true
-      style-vendorizer:
-        optional: true
 
   hasown@2.0.4:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
@@ -1096,14 +1060,6 @@ packages:
 
   mdast-util-gfm-autolink-literal@1.0.3:
     resolution: {integrity: sha512-My8KJ57FYEy2W2LyNom4n3E7hKTuQk/0SES0u16tjA9Z3oFkF4RrC/hPAPgjlSpezsOvI8ObcXcElo92wn5IGA==}
-    peerDependencies:
-      mdast-util-from-markdown: '*'
-      mdast-util-to-markdown: '*'
-    peerDependenciesMeta:
-      mdast-util-from-markdown:
-        optional: true
-      mdast-util-to-markdown:
-        optional: true
 
   mdast-util-gfm-footnote@1.0.2:
     resolution: {integrity: sha512-56D19KOGbE00uKVj3sgIykpwKL179QsVFwx/DCW0u/0+URsryacI4MAdNJl0dh+u2PSsD9FtxPFbHCzJ78qJFQ==}
@@ -1346,11 +1302,6 @@ packages:
 
   remark-parse@10.0.2:
     resolution: {integrity: sha512-3ydxgHa/ZQzG8LvC7jTXccARYDcRld3VfcgIIFs7bI6vbRSxJJmzgLEIIoYKyrfhaY+ujuWaf/PJiMZXoiCXgw==}
-    peerDependencies:
-      vfile: '*'
-    peerDependenciesMeta:
-      vfile:
-        optional: true
 
   remark-rehype@10.1.0:
     resolution: {integrity: sha512-EFmR5zppdBp0WQeDVZ/b66CWJipB2q2VLNFMabzDSGR66Z2fQii83G5gTBbgGEnEEA0QRussvrFHxk1HWGJskw==}
@@ -1513,7 +1464,6 @@ packages:
       '@types/node': ^18.0.0 || >=20.0.0
       less: '*'
       lightningcss: ^1.21.0
-      pnpapi: '*'
       sass: '*'
       sass-embedded: '*'
       stylus: '*'
@@ -1525,8 +1475,6 @@ packages:
       less:
         optional: true
       lightningcss:
-        optional: true
-      pnpapi:
         optional: true
       sass:
         optional: true
@@ -1715,14 +1663,13 @@ snapshots:
       source-map: 0.5.7
       stylis: 4.2.0
     transitivePeerDependencies:
-      - '@emotion/sheet'
       - supports-color
 
   '@emotion/cache@11.14.0':
     dependencies:
       '@emotion/memoize': 0.9.0
       '@emotion/sheet': 1.4.0
-      '@emotion/utils': 1.4.2(@emotion/sheet@1.4.0)
+      '@emotion/utils': 1.4.2
       '@emotion/weak-memoize': 0.4.0
       stylis: 4.2.0
 
@@ -1747,11 +1694,11 @@ snapshots:
       '@emotion/use-insertion-effect-with-fallbacks': 1.2.0(react@18.2.0)
       '@emotion/utils': 1.4.2
       '@emotion/weak-memoize': 0.4.0
-      '@types/react': 18.3.31
       hoist-non-react-statics: 3.3.2
       react: 18.2.0
+    optionalDependencies:
+      '@types/react': 18.3.31
     transitivePeerDependencies:
-      - '@emotion/sheet'
       - supports-color
 
   '@emotion/serialize@1.3.3':
@@ -1761,8 +1708,6 @@ snapshots:
       '@emotion/unitless': 0.10.0
       '@emotion/utils': 1.4.2
       csstype: 3.2.3
-    transitivePeerDependencies:
-      - '@emotion/sheet'
 
   '@emotion/sheet@1.4.0': {}
 
@@ -1773,10 +1718,6 @@ snapshots:
       react: 18.2.0
 
   '@emotion/utils@1.4.2': {}
-
-  '@emotion/utils@1.4.2(@emotion/sheet@1.4.0)':
-    dependencies:
-      '@emotion/sheet': 1.4.0
 
   '@emotion/weak-memoize@0.4.0': {}
 
@@ -1858,15 +1799,15 @@ snapshots:
       '@floating-ui/core': 1.8.0
       '@floating-ui/utils': 0.2.12
 
-  '@floating-ui/react-dom@1.3.0(react@18.2.0)(react-dom@18.2.0(react@18.2.0))':
+  '@floating-ui/react-dom@1.3.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@floating-ui/dom': 1.8.0
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  '@floating-ui/react@0.19.2(react@18.2.0)(react-dom@18.2.0(react@18.2.0))':
+  '@floating-ui/react@0.19.2(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
-      '@floating-ui/react-dom': 1.3.0(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
+      '@floating-ui/react-dom': 1.3.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       aria-hidden: 1.2.6
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
@@ -1917,33 +1858,33 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@mantine/core@5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(@mantine/hooks@5.10.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0)))(@types/react@18.3.31)(react@18.2.0)(react-dom@18.2.0(react@18.2.0))':
+  '@mantine/core@5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(@mantine/hooks@5.10.5(react@18.2.0))(@types/react@18.3.31)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
-      '@floating-ui/react': 0.19.2(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
-      '@mantine/hooks': 5.10.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
-      '@mantine/styles': 5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
+      '@floating-ui/react': 0.19.2(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@mantine/hooks': 5.10.5(react@18.2.0)
+      '@mantine/styles': 5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@mantine/utils': 5.10.5(react@18.2.0)
-      '@radix-ui/react-scroll-area': 1.0.2(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
+      '@radix-ui/react-scroll-area': 1.0.2(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
       react-textarea-autosize: 8.3.4(@types/react@18.3.31)(react@18.2.0)
     transitivePeerDependencies:
-      - use-isomorphic-layout-effect
+      - '@emotion/react'
+      - '@types/react'
 
-  '@mantine/dates@5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(@mantine/core@5.10.5(@mantine/hooks@5.10.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0)))(react@18.2.0)(react-dom@18.2.0(react@18.2.0)))(@mantine/hooks@5.10.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0)))(@types/react@18.3.31)(dayjs@1.11.23)(react@18.2.0)':
+  '@mantine/dates@5.10.5(@mantine/core@5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(@mantine/hooks@5.10.5(react@18.2.0))(@types/react@18.3.31)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(@mantine/hooks@5.10.5(react@18.2.0))(dayjs@1.11.23)(react@18.2.0)':
     dependencies:
-      '@mantine/core': 5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(@mantine/hooks@5.10.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0)))(@types/react@18.3.31)(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
-      '@mantine/hooks': 5.10.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
+      '@mantine/core': 5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(@mantine/hooks@5.10.5(react@18.2.0))(@types/react@18.3.31)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@mantine/hooks': 5.10.5(react@18.2.0)
       '@mantine/utils': 5.10.5(react@18.2.0)
       dayjs: 1.11.23
       react: 18.2.0
 
-  '@mantine/hooks@5.10.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0))':
+  '@mantine/hooks@5.10.5(react@18.2.0)':
     dependencies:
       react: 18.2.0
-      react-dom: 18.2.0(react@18.2.0)
 
-  '@mantine/styles@5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(react-dom@18.2.0(react@18.2.0))':
+  '@mantine/styles@5.10.5(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@emotion/react': 11.14.0(@types/react@18.3.31)(react@18.2.0)
       clsx: 1.1.1
@@ -2013,7 +1954,7 @@ snapshots:
       '@babel/runtime': 7.29.13
       react: 18.2.0
 
-  '@radix-ui/react-presence@1.0.0(react@18.2.0)(react-dom@18.2.0(react@18.2.0))':
+  '@radix-ui/react-presence@1.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@babel/runtime': 7.29.13
       '@radix-ui/react-compose-refs': 1.0.0(react@18.2.0)
@@ -2021,14 +1962,14 @@ snapshots:
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  '@radix-ui/react-primitive@1.0.1(react@18.2.0)(react-dom@18.2.0(react@18.2.0))':
+  '@radix-ui/react-primitive@1.0.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@babel/runtime': 7.29.13
       '@radix-ui/react-slot': 1.0.1(react@18.2.0)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  '@radix-ui/react-scroll-area@1.0.2(react@18.2.0)(react-dom@18.2.0(react@18.2.0))':
+  '@radix-ui/react-scroll-area@1.0.2(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@babel/runtime': 7.29.13
       '@radix-ui/number': 1.0.0
@@ -2036,8 +1977,8 @@ snapshots:
       '@radix-ui/react-compose-refs': 1.0.0(react@18.2.0)
       '@radix-ui/react-context': 1.0.0(react@18.2.0)
       '@radix-ui/react-direction': 1.0.0(react@18.2.0)
-      '@radix-ui/react-presence': 1.0.0(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
-      '@radix-ui/react-primitive': 1.0.1(react@18.2.0)(react-dom@18.2.0(react@18.2.0))
+      '@radix-ui/react-presence': 1.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@radix-ui/react-primitive': 1.0.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@radix-ui/react-use-callback-ref': 1.0.0(react@18.2.0)
       '@radix-ui/react-use-layout-effect': 1.0.0(react@18.2.0)
       react: 18.2.0
@@ -2275,9 +2216,9 @@ snapshots:
 
   cross-env@7.0.3:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -2345,7 +2286,7 @@ snapshots:
 
   find-root@1.1.0: {}
 
-  focus-trap-react@9.0.2(prop-types@15.8.1)(react@18.2.0)(react-dom@18.2.0(react@18.2.0)):
+  focus-trap-react@9.0.2(prop-types@15.8.1)(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
     dependencies:
       focus-trap: 6.9.4
       prop-types: 15.8.1
@@ -2359,7 +2300,7 @@ snapshots:
 
   fraction.js@5.3.4: {}
 
-  framer-motion@8.5.5(react@18.2.0)(react-dom@18.2.0(react@18.2.0)):
+  framer-motion@8.5.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
     dependencies:
       '@motionone/dom': 10.18.0
       hey-listen: 1.0.8
@@ -2483,13 +2424,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-gfm-autolink-literal@1.0.3(mdast-util-from-markdown@1.3.1)(mdast-util-to-markdown@1.5.0):
+  mdast-util-gfm-autolink-literal@1.0.3:
     dependencies:
       '@types/mdast': 3.0.15
       ccount: 2.0.1
       mdast-util-find-and-replace: 2.2.2
-      mdast-util-from-markdown: 1.3.1
-      mdast-util-to-markdown: 1.5.0
       micromark-util-character: 1.2.0
 
   mdast-util-gfm-footnote@1.0.2:
@@ -2520,7 +2459,7 @@ snapshots:
   mdast-util-gfm@2.0.2:
     dependencies:
       mdast-util-from-markdown: 1.3.1
-      mdast-util-gfm-autolink-literal: 1.0.3(mdast-util-from-markdown@1.3.1)(mdast-util-to-markdown@1.5.0)
+      mdast-util-gfm-autolink-literal: 1.0.3
       mdast-util-gfm-footnote: 1.0.2
       mdast-util-gfm-strikethrough: 1.0.3
       mdast-util-gfm-table: 1.0.7
@@ -2816,21 +2755,19 @@ snapshots:
 
   react-hook-form@7.91.0(@types/react@18.3.31)(react@18.2.0):
     dependencies:
-      '@types/react': 18.3.31
       react: 18.2.0
-
-  react-hot-toast@2.6.1(@types/react@18.3.31)(@types/react-dom@18.3.7(@types/react@18.3.31))(react@18.2.0)(react-dom@18.2.0(react@18.2.0)):
-    dependencies:
+    optionalDependencies:
       '@types/react': 18.3.31
-      '@types/react-dom': 18.3.7(@types/react@18.3.31)
+
+  react-hot-toast@2.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
+    dependencies:
       csstype: 3.2.3
       goober: 2.1.19(csstype@3.2.3)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
-    transitivePeerDependencies:
-      - '@babel/helper-module-imports'
-      - babel-plugin-macros
-      - style-vendorizer
+    optionalDependencies:
+      '@types/react': 18.3.31
+      '@types/react-dom': 18.3.7(@types/react@18.3.31)
 
   react-is@16.13.1: {}
 
@@ -2848,7 +2785,7 @@ snapshots:
       property-information: 6.5.0
       react: 18.2.0
       react-is: 18.3.1
-      remark-parse: 10.0.2(vfile@5.3.7)
+      remark-parse: 10.0.2
       remark-rehype: 10.1.0
       space-separated-tokens: 2.0.2
       style-to-object: 0.4.4
@@ -2866,6 +2803,8 @@ snapshots:
       react: 18.2.0
       use-composed-ref: 1.4.0(@types/react@18.3.31)(react@18.2.0)
       use-latest: 1.3.0(@types/react@18.3.31)(react@18.2.0)
+    transitivePeerDependencies:
+      - '@types/react'
 
   react@18.2.0:
     dependencies:
@@ -2880,12 +2819,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  remark-parse@10.0.2(vfile@5.3.7):
+  remark-parse@10.0.2:
     dependencies:
       '@types/mdast': 3.0.15
       mdast-util-from-markdown: 1.3.1
       unified: 10.1.2
-      vfile: 5.3.7
     transitivePeerDependencies:
       - supports-color
 
@@ -3030,19 +2968,22 @@ snapshots:
 
   use-composed-ref@1.4.0(@types/react@18.3.31)(react@18.2.0):
     dependencies:
-      '@types/react': 18.3.31
       react: 18.2.0
+    optionalDependencies:
+      '@types/react': 18.3.31
 
   use-isomorphic-layout-effect@1.2.1(@types/react@18.3.31)(react@18.2.0):
     dependencies:
-      '@types/react': 18.3.31
       react: 18.2.0
+    optionalDependencies:
+      '@types/react': 18.3.31
 
   use-latest@1.3.0(@types/react@18.3.31)(react@18.2.0):
     dependencies:
-      '@types/react': 18.3.31
       react: 18.2.0
       use-isomorphic-layout-effect: 1.2.1(@types/react@18.3.31)(react@18.2.0)
+    optionalDependencies:
+      '@types/react': 18.3.31
 
   uvu@0.5.6:
     dependencies:
@@ -3065,14 +3006,12 @@ snapshots:
 
   vite@5.4.21(@types/node@20.19.43):
     dependencies:
-      '@types/node': 20.19.43
       esbuild: 0.21.5
       postcss: 8.5.32
       rollup: 4.68.2
     optionalDependencies:
+      '@types/node': 20.19.43
       fsevents: 2.3.3
-    transitivePeerDependencies:
-      - pnpapi
 
   web-vitals@2.1.4: {}
 
