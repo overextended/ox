@@ -1,3 +1,4 @@
+import { isEnhanced } from "@overextended/ox_lib/index";
 import Locale from "common/locale";
 
 const convars = [
@@ -11,6 +12,8 @@ const convars = [
 ];
 
 setTimeout(() => {
+  if (isEnhanced) return;
+
   const ignoreAdvisories = new Set(JSON.parse(GetConvar("ox:ignoreSecurityAdvisory", "[]")));
   const settings: string[] = [];
 
