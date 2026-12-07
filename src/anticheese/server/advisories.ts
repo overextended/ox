@@ -18,7 +18,7 @@ setTimeout(() => {
   const settings: string[] = [];
 
   for (const { name, recommended, default: defaultValue } of convars) {
-    if (ignoreAdvisories.has(`sv_${name}`)) continue;
+    if (ignoreAdvisories.has(name.replace("sv_", ""))) continue;
 
     const value = JSON.parse(GetConvar(name, String(defaultValue)));
 
