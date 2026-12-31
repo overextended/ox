@@ -172,9 +172,10 @@ end
 
 ---@param value string|number|function|nil
 ---@param unit string
+---@param currentTime? number
 ---@return number|false|nil
-local function getTimeUnit(value, unit)
-    local currentTime = currentDate[unit]
+local function getTimeUnit(value, unit, currentTime)
+    currentTime = currentTime or currentDate[unit]
 
     if not value then
         return unit == 'min' and currentTime + 1 or currentTime
@@ -278,15 +279,7 @@ function OxTask:getNextTime()
         minute = minute % maxUnits.min
 
         if hour == currentDate.hour then
-            if not self.hour then
-                hour += carry
-            elseif not self.day then
-                day += carry
-            elseif not self.month then
-                month += carry
-            else
-                month += 12 * carry
-            end
+            hour = getTimeUnit(self.hour, 'hour', hour + carry) --[[@as number]]
         end
     end
 
