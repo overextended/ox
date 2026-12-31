@@ -203,10 +203,10 @@ local function getTimeUnit(value, unit)
             min, max = tonumber(min, 10), tonumber(max, 10)
 
             if unit == 'min' then
-                if currentTime >= max then
-                    return min + unitMax
-                end
-            elseif currentTime > max then
+                currentTime += 1
+            end
+
+            if currentTime > max then
                 return min + unitMax
             end
 
