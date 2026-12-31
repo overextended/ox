@@ -419,7 +419,7 @@ function OxTask:scheduleTask()
 
         Citizen.CreateThreadNow(function()
             self:job(currentDate)
-            self.lastRun = os.time()
+            self.lastRun = runAt
         end)
 
         return true
